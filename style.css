@@ -40,16 +40,20 @@ body{
     margin-bottom:30px;
 }
 
-.btn{
-    background:#3b82f6;
-    color:white;
-    text-decoration:none;
-    padding:15px 30px;
-    border-radius:8px;
+.btn {
+    display: inline-block;
+    margin: 10px;
+    background: #3b82f6;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
 }
 
-.btn:hover{
-    background:#2563eb;
+.btn:hover {
+    background: #1d4ed8;
+    transform: scale(1.05);
 }
 
 section{
